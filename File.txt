@@ -1,3 +1,7 @@
 Hello Everyone
 
 Welcome to PCCE
+Skills:
+Python
+Java
+SQL
